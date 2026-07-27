@@ -1,5 +1,25 @@
 <h2 align="left">I'm zykem. A developer located in Austria.</h2>
 
+<p align="left">
+  FiveM developer & freelancer running <a href="" target="_blank">Soon</a> on Tebex, and an active maintainer of the <a href="https://github.com/esx-framework" target="_blank">ESX Framework</a>.
+</p>
+
+###
+
+<div align="left">
+  <a href="https://zykem.dev" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=googlechrome&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="portfolio website" />
+  </a>
+  <img width="12" />
+  <a href="https://github.com/esx-framework" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=ESX%20Framework&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="esx framework" />
+  </a>
+  <img width="12" />
+  <a href="" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Soon%20&logo=shopify&label=&color=00D26A&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="vanta scripts" />
+  </a>
+</div>
+
 ###
 
 <div align="left">
@@ -26,7 +46,7 @@
 
 <div align="left">
   <img src="https://img.shields.io/static/v1?message=zykem9&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <a href="mailto:zykemdev@gmail.com?subject=General%20INquiries,%20Job%20offer" target="_blank">
+  <a href="mailto:dev.wavescripts@gmail.com?subject=General%20Inquiries,%20Job%20offer" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
   </a>
 </div>
