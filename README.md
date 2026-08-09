@@ -1,7 +1,7 @@
 <h2 align="left">I'm zykem. A developer located in Austria.</h2>
 
 <p align="left">
-  FiveM developer & freelancer running <a href="" target="_blank">Soon</a> on Tebex, and an active maintainer of the <a href="https://github.com/esx-framework" target="_blank">ESX Framework</a>.
+  Freelancer and an active maintainer of the <a href="https://github.com/esx-framework" target="_blank">ESX Framework</a>.
 </p>
 
 ###
